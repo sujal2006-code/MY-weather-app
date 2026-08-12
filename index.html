@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google-site-verification" content="CeRwZ1Pd5Kp8DdCfdqwnHtSAD0-5oY8EfFuHTcyBBjc" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <div class="container">
+        <h1>S.S Weather App</h1>
+       <div class="search">
+    <div class="search-box">
+        <input type="text" id="city-input" placeholder="Search City" autocomplete="off">
+        <div id="suggestions"></div>
+    </div>
+
+    <button id="searching">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        Search
+    </button>
+</div>
+      
+        <div class="information1">
+            <div id="icon">
+                <img id="weather-icon" alt="Weather Icon">
+            </div>
+            <div class="details">
+                <p id="temp1">29°C</p>
+                <p id="city">Bhubaneshwar</p>
+                <p id="feellike">Feels like:31°C</p>
+                <p id="condition">Clear sky</p>
+            </div>
+        </div>
+
+        <div class="information2">
+            <div class="humidity">
+                <p><i class="fa-solid fa-droplet"></i> Humidity</p>
+                <p id="humi">72%</p>
+            </div>
+            <div class="wind">
+                <p><i class="fa-solid fa-wind"></i> Wind</p>
+                <p id="winds">12 km/h</p>
+            </div>
+            <div class="visible">
+                <p><i class="fa-solid fa-eye"></i> Visibility</p>
+                <p id="visibility">10 km</p>
+            </div>
+        </div>
+
+        <div class="information3">
+            <div class="sunrise">
+               <p><i class="fa-solid fa-sun"></i> Sunrise</p>
+                <p id="sunrise-time">5:18 AM</p>
+            </div>
+
+            <div class="sunset">
+               <p><i class="fa-solid fa-moon"></i> Sunset</p>
+                <p id="sunset-time">6:28 PM</p>
+            </div>
+            
+            <div class="press">
+                <p><i class="fa-solid fa-cloud"></i> Pressure</p>
+                <p id="pressure1"> 1008 hpa</p>
+            </div>
+        </div>
+
+        <div><h2>5 DAY FORECAST</h2></div>
+
+        <div class="forecast" id="forecast">
+
+    <div class="forecast-card">
+        <p class="day">Mon</p>
+        <img class="forecast-icon">
+        <p class="forecast-temp">31°C / 24°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <p class="day">Tue</p>
+        <img class="forecast-icon">
+        <p class="forecast-temp">29°C / 23°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <p class="day">Wed</p>
+         <img class="forecast-icon">
+        <p class="forecast-temp">30°C / 24°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <p class="day">Thu</p>
+        <img class="forecast-icon">
+        <p class="forecast-temp">28°C / 22°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <p class="day">Fri</p>
+        <img class="forecast-icon">
+        <p class="forecast-temp">32°C / 25°C</p>
+    </div>
+
+</div>
+    </div>
+</body>
+<script src="app.js"></script>
+</html>
